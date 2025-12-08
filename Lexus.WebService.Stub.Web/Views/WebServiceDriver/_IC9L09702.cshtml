@@ -1,0 +1,23 @@
+﻿@model Lexus.WebService.Stub.Web.Models.MainModel
+
+@if (Model.IC9L09702 != null)
+{ 
+    <ul class="paramList">
+        <li class="param">
+            <div class="pramTitle">顧客ID(CdCstmr)</div>
+            <input type="text" class="pramValue imeOff" id="IC9L09702-CdCstmr" value="@Model.IC9L09702.CdCstmr" />
+        </li>
+        <li class="param">
+            <div class="pramTitle">お客様コード(CdOkyaku)</div>
+            <input type="text" class="pramValue imeOff" id="IC9L09702-CdOkyaku" value="@Model.IC9L09702.CdOkyaku" />
+        </li>
+        <li class="param">
+            <div class="pramTitle">来店通知ID(CdRtt)</div>
+            <input type="text" class="pramValue imeOff" id="IC9L09702-CdRtt" value="@Model.IC9L09702.CdRtt" />
+        </li>
+        <li class="param">
+            <div class="pramTitle">取得対象日(DtSyutoku)</div>
+            <input type="text" class="pramValue imeOff" id="IC9L09702-DtSyutoku" value="@Model.IC9L09702.DtSyutoku" />
+        </li>
+    </ul>
+}

@@ -1,0 +1,17 @@
+﻿@model Lexus.WebService.Stub.Web.Models.MainModel
+
+@if (Model.IC9L20136 != null)
+{ 
+    <ul class="paramList">
+    </ul>
+}
+
+<script>
+    $(function () {
+        $("#IC9L20136-MjTenpo").on("change", function (aEvent) {
+            var index = $("#IC9L20136-MjTenpo").val();
+            $("#IC9L20136-CdKaisya").val(index);
+            $("#IC9L20136-CdTenpo").val(index);
+        });
+    });
+</script>

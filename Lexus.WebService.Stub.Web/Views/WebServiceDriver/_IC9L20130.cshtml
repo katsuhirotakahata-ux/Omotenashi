@@ -1,0 +1,41 @@
+﻿@model Lexus.WebService.Stub.Web.Models.MainModel
+
+@if (Model.IC9L20130 != null)
+{ 
+<ul class="paramList">
+    <li class="param">
+        <div class="pramTitle">顔登録ID(IdKaoTouroku)</div>
+        <input type="text" class="pramValue" id="IC9L20130-IdKaoTouroku" value="@Model.IC9L20130.IdKaoTouroku" />
+    </li>
+    <li class="param">
+        <div class="pramTitle">顔画像ファイルベース名(MjKaoImageBaseName)</div>
+        <input type="text" class="pramValue" id="IC9L20130-MjKaoImageBaseName" value="@Model.IC9L20130.MjKaoImageBaseName" />
+    </li>
+    <li class="param">
+        <div class="pramTitle">顔画像ファイル拡張子(MjKaoImageExt)</div>
+        <input type="text" class="pramValue" id="IC9L20130-MjKaoImageExt" value="@Model.IC9L20130.MjKaoImageExt" />
+    </li>
+    <li class="param">
+        <div class="pramTitle">カメラコード(CameraCode)</div>
+        <input type="text" class="pramValue" id="IC9L20130-CameraCode" value="@Model.IC9L20130.CameraCode" />
+    </li>
+    <li class="param">
+        <div class="pramTitle">グループID(GroupId)</div>
+        <input type="text" class="pramValue" id="IC9L20130-GroupId" value="@Model.IC9L20130.GroupId" />
+    </li>
+    <li class="param">
+        <div class="pramTitle">照合スコア(VerifyScore)</div>
+        <input type="text" class="pramValue" id="IC9L20130-VerifyScore" value="@Model.IC9L20130.VerifyScore" />
+    </li>
+</ul>
+}
+
+<script>
+    $(function () {
+        $("#IC9L20130-MjTenpo").on("change", function (aEvent) {
+            var index = $("#IC9L20130-MjTenpo").val();
+            $("#IC9L20130-CdKaisya").val(index);
+            $("#IC9L20130-CdTenpo").val(index);
+        });
+    });
+</script>

@@ -1,0 +1,98 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.IO;
+using System.Xml;
+using System.Xml.Linq;
+using System.Xml.Serialization;
+using System.Data;
+using System.Data.Common;
+using Lexus.WebService.Stub.Business.XML;
+using Lexus.WebService.Stub.Business.DTO;
+using Lexus.WebService.Stub.DataAccess.DataAccess;
+
+namespace Lexus.WebService.Stub.Business.Service
+{
+    public class IC9L20130Service : BaseService
+    {
+        #region コンストラクタ
+
+        public IC9L20130Service(string methodName, string tenpoCode)
+            : base(methodName, tenpoCode)
+        {
+        }
+
+        public IC9L20130Service(string methodName, string serverIp, string dbUserId, string dbPassWord)
+            : base(methodName, serverIp, dbUserId, dbPassWord)
+        {
+        }
+        #endregion
+
+        #region 公開関数
+
+        public string CreateRequestXML(string CdKaisya, string CdTenpo, string IdKaoTouroku, string MjKaoImageBaseName, string MjKaoImageExt, string CameraCode, string GroupId, string VerifyScore)
+        {
+            IC9L20130RequestXml xml = new IC9L20130RequestXml();
+
+            // Headerクラス生成
+            IC9L20130RequestXml.RootHead createRespHead = new IC9L20130RequestXml.RootHead()
+            {
+                TransmissionDate = DateTime.Now.ToString("yyyy/MM/dd HH:mm:ss")
+            };
+
+            // Detailクラス生成
+            IC9L20130RequestXml.RootKaoNinshoList ninshoList = new IC9L20130RequestXml.RootKaoNinshoList();
+            ninshoList.KaoNinshoInformation = new List<IC9L20130RequestXml.RootKaoNinshoInformation>();
+            ninshoList.KaoNinshoInformation.Add(new IC9L20130RequestXml.RootKaoNinshoInformation()
+            {
+                CdKaisya = CdKaisya,
+                CdTenpo = CdTenpo,
+                IdKaoTouroku = IdKaoTouroku,
+                MjKaoImageBaseName = MjKaoImageBaseName,
+                MjKaoImageExt = MjKaoImageExt,
+                CameraCode = CameraCode,
+                GroupId = GroupId,
+                VerifyScore = VerifyScore
+            });
+
+            IC9L20130RequestXml.RootDetail createRespDetail = new IC9L20130RequestXml.RootDetail()
+            {
+                KaoNinshoList = ninshoList
+            };
+
+            //Header,Detailにセットした値をResponseに反映
+            xml.Head = createRespHead;
+            xml.Detail = createRespDetail;
+
+            string xmlString = string.Empty;
+            using (StringWriter writer = new StringWriter())
+            {
+                XmlSerializer outXml = new XmlSerializer(typeof(IC9L20130RequestXml));
+                outXml.Serialize(writer, xml);
+                xmlString = writer.ToString();
+            }
+
+            return xmlString;
+        }
+
+        public string Send(IC9L20130RequestXml xml)
+        {
+            string uri = base.GetWebServiceUrl();
+            string xmlString = string.Empty;
+
+            using (StringWriter writer = new StringWriter())
+            {
+                XmlSerializer outXml = new XmlSerializer(typeof(IC9L20130RequestXml));
+                outXml.Serialize(writer, xml);
+                xmlString = writer.ToString();
+            }
+
+            return base.CallWebService(xmlString, uri);
+        }
+
+        #endregion
+
+    }
+}

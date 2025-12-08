@@ -1,0 +1,70 @@
+﻿@model Lexus.WebService.Stub.Web.Models.MainModel
+
+@if (Model.IC9L20101 != null)
+{ 
+    <ul class="paramList">
+        <li class="param">
+            <div class="pramTitle">カメラコード(CdKamera)</div>
+            <div id="IC9L20101-CdKameraList" class="pramValue">
+                  @Html.Partial("_IC9L20101GKList", Model.IC9L20101)
+            </div>
+        </li>
+        <li class="param">
+            <div class="pramTitle">陸支名称(NoRikush)</div>
+            <input type="text" class="pramValue imeOn" id="IC9L20101-NoRikush" value="@Model.IC9L20101.NoRikush" />
+        </li>
+        <li class="param">
+            <div class="pramTitle">車種区分(NoSyasyu)</div>
+            <input type="text" class="pramValue imeOff" id="IC9L20101-NoSyasyu" value="@Model.IC9L20101.NoSyasyu" />
+        </li>
+        <li class="param">
+            <div class="pramTitle">業態コード(NoGyotai)</div>
+            <input type="text" class="pramValue imeOn" id="IC9L20101-NoGyotai" value="@Model.IC9L20101.NoGyotai" />
+        </li>
+        <li class="param">
+            <div class="pramTitle">整理番号(NoSeiri)</div>
+            <input type="text" class="pramValue imeOff" id="IC9L20101-NoSeiri" value="@Model.IC9L20101.NoSeiri" />
+        </li>
+        <li class="param">
+            <div class="pramTitle">車種区分(KbSyasyu)</div>
+            <select class="pramValue"  id="IC9L20101-KbSyasyu">
+                <option value="1" selected>自家用車</option>
+                <option value="2">事業用</option>
+                <option value="0">不明</option>
+            </select>
+        </li>
+        <li class="param">
+            <div class="pramTitle">入出区分(KbInOut)</div>
+            <select class="pramValue"  id="IC9L20101-KbInOut">
+                <option value="1" selected>IN</option>
+                <option value="2">OUT</option>
+                <option value="3">不明</option>
+            </select>
+        </li>
+        <li class="param">
+            <div class="pramTitle">車両画像ファイル名(VclPicNm)</div>
+            <input type="text" class="pramValue" id="IC9L20101-VclPicNm" value="@Model.IC9L20101.VclPicNm"  />
+        </li>
+    </ul>
+}
+
+<script>
+    $(function () {
+        $("#IC9L20101-MjTenpo").on("change", function (aEvent) {
+            var index = $("#IC9L20101-MjTenpo").val();
+            $("#IC9L20101-CdKaisya").val(index);
+            $("#IC9L20101-CdTenpo").val(index);
+            $("#IC9L20101-CdHanbaitn").val(index);
+
+            Common.executePost(
+                '@Url.Action("GetGateCameraList")',
+                {
+                    kaisyaCode: $("#IC9L20101-CdKaisya option:selected").text(),
+                    tenpoCode: $("#IC9L20101-CdTenpo option:selected").text()
+                }
+            ).done(function (data) {
+                $("#IC9L20101-CdKameraList").html(data);
+            });
+        });
+    });
+</script>

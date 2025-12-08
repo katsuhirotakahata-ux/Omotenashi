@@ -1,0 +1,49 @@
+﻿@model Lexus.WebService.Stub.Web.Models.MainModel
+
+@if (Model.IC9L20134 != null)
+{ 
+    <ul class="paramList">
+        <li class="param">
+            <div class="pramTitle">来店通知ID(CdNotifyVisit)</div>
+            <div id="IC9L20134-RTTList" class="pramValue">
+                  @Html.Partial("_IC9L20134RTTList", Model.IC9L20134)
+            </div>
+        </li>
+        <li class="param">
+            <div class="pramTitle">お出迎えスタッフコード(CdWelcomeStaff)</div>
+            <input type="text" class="pramValue imeOff" id="IC9L20134-CdWelcomeStaff"  value="@Model.IC9L20134.CdWelcomeStaff"/>
+        </li>
+        <li class="param">
+            <div class="pramTitle">お出迎えスタッフ名(MjWelcomeStaff)</div>
+            <input type="text" class="pramValue imeOn" id="IC9L20134-MjWelcomeStaff"  value="@Model.IC9L20134.MjWelcomeStaff"/>
+        </li>
+        <li class="param">
+            <div class="pramTitle">キャンセルフラグ(FgCancel)</div>
+            <select class="pramValue"  id="IC9L20134-FgCancel">
+                <option value="0" selected>キャンセルじゃない</option>
+                <option value="1">キャンセル</option>
+            </select>
+        </li>
+    </ul>
+}
+
+<script>
+    $(function () {
+        $("#IC9L20134-MjTenpo").on("change", function (aEvent) {
+            var index = $("#IC9L20134-MjTenpo").val();
+            $("#IC9L20134-CdKaisya").val(index);
+            $("#IC9L20134-CdTenpo").val(index);
+
+            Common.executePost(
+                '@Url.Action("GetRaitenTutiList")',
+                {
+                    kaisyaCode: $("#IC9L20134-CdKaisya option:selected").text(),
+                    tenpoCode: $("#IC9L20134-CdTenpo option:selected").text(),
+                    ifId: "IC9L20134"
+                }
+            ).done(function (data) {
+                $("#IC9L20134-RTTList").html(data);
+            });
+        });
+    });
+</script>

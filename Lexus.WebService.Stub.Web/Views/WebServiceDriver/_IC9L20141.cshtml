@@ -1,0 +1,81 @@
+﻿@model Lexus.WebService.Stub.Web.Models.MainModel
+
+@if (Model.IC9L20141 != null)
+{ 
+    <ul class="paramList">
+        <li class="param">
+            <div class="pramTitle">来店通知ID(CdNotifyVisit)</div>
+            <div id="IC9L20141-RTTList" class="pramValue">
+                  @Html.Partial("_IC9L20141RTTList", Model.IC9L20141)
+            </div>
+        </li>
+        <li class="param">
+            <div class="pramTitle">来店目的コード(CdRaitenMokuteki)</div>
+            <select class="pramValue"  id="IC9L20141-CdRaitenMokuteki">
+                @for (int i = 0; i < Model.IC9L20141.raitenList.Count; i++)
+			    {
+                    <option value="@i">@Model.IC9L20141.raitenList[i].CdMokuteki</option>
+			    }
+            </select>
+        </li>
+        <li class="param">
+            <div class="pramTitle">来店目的名称(MjRaitenMokuteki)</div>
+            <select class="pramValue"  id="IC9L20141-MjRaitenMokuteki">
+                @for (int i = 0; i < Model.IC9L20141.raitenList.Count; i++)
+			    {
+                    <option value="@i">@Model.IC9L20141.raitenList[i].MjMokuteki</option>
+			    }
+            </select>
+        </li>
+        <li class="param">
+            <div class="pramTitle">待ち/外出区分(KbMatiazukari)</div>
+            <select class="pramValue"  id="IC9L20141-KbGaisyutu">
+                <option value="1" selected>待ち</option>
+                <option value="2">外出</option>
+            </select>
+        </li>
+        <li class="param">
+            <div class="pramTitle">戻り日付(DdModori)</div>
+            <input type="text" class="pramValue" id="IC9L20141-DdModori" value="@Model.IC9L20141.DdModori"/>
+        </li>
+        <li class="param">
+            <div class="pramTitle">戻り時間(TmModori)</div>
+            <input type="text" class="pramValue" id="IC9L20141-TmModori" value="@Model.IC9L20141.TmModori"/>
+        </li>
+        <li class="param">
+            <div class="pramTitle">ご用命(CdSntagyme)</div>
+            <input type="text" class="pramValue" id="IC9L20141-CdSntagyme" value="@Model.IC9L20141.CdSntagyme"/>
+        </li>
+    </ul>
+}
+
+<script>
+    $(function () {
+        $("#IC9L20141-MjTenpo").on("change", function (aEvent) {
+            var index = $("#IC9L20141-MjTenpo").val();
+            $("#IC9L20141-CdKaisya").val(index);
+            $("#IC9L20141-CdTenpo").val(index);
+
+            Common.executePost(
+                '@Url.Action("GetRaitenTutiList")',
+                {
+                    kaisyaCode: $("#IC9L20141-CdKaisya option:selected").text(),
+                    tenpoCode: $("#IC9L20141-CdTenpo option:selected").text(),
+                    ifId: "IC9L20141"
+                }
+            ).done(function (data) {
+                $("#IC9L20141-RTTList").html(data);
+            });
+        });
+
+        $("#IC9L20141-CdRaitenMokuteki").on("change", function (aEvent) {
+            var index = $("#IC9L20141-CdRaitenMokuteki").val();
+            $("#IC9L20141-MjRaitenMokuteki").val(index);
+        });
+
+        $("#IC9L20141-MjRaitenMokuteki").on("change", function (aEvent) {
+            var index = $("#IC9L20141-MjRaitenMokuteki").val();
+            $("#IC9L20141-CdRaitenMokuteki").val(index);
+        });
+    });
+</script>

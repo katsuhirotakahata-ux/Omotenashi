@@ -1,0 +1,95 @@
+﻿@{
+    ViewBag.Title = "Index";
+}
+
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex, nofollow">
+    <title>ai21-eCRB連携デモ</title>
+    <script src="stall/jquery/jquery-1.9.1.min.js"></script>
+    <style type="text/css">
+        a {
+            margin: 0;
+            padding: 0;
+            font-size: 100%;
+            vertical-align: baseline;
+            background: transparent;
+        }
+
+            a:link, a:visited, a:active, a:hover {
+                text-decoration: none;
+            }
+
+        *, *::after, *::before {
+            -webkit-box-sizing: border-box;
+            -moz-box-sizing: border-box;
+            box-sizing: border-box;
+        }
+
+        #wrap {
+            width: 980px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 1.8em;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-spacing: 0;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+            table tr:first-child td {
+                border-top: 1px solid #84b2e0;
+            }
+
+            table tr td:last-child {
+                border-bottom: 1px solid #84b2e0;
+            }
+
+            table tr td {
+                text-align: center;
+                line-height: 1.4;
+                vertical-align: middle;
+                padding: 8px 15px;
+                border-left: 1px solid #84b2e0;
+                border-right: 1px solid #84b2e0;
+            }
+
+                table tr td a {
+                    color: #09f;
+                    display: block;
+                }
+
+            table tr:nth-child(2n+1) {
+                background: #f1f6fc;
+            }
+    </style>
+</head>
+<body>
+    <div id="wrap">
+        <h1>LEXUS おもてなし管理システム ドライバメニュー</h1>
+        <div class="main">
+            <table id="menuTable">
+                <tr>
+                    <td>
+                        <a href="@Url.Content("~/WebServiceDriver/")" style="font-size: 40px;">WebServiceDriver</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <a href="@Url.Content("~/PushDriver/")" style="font-size: 40px;">PushDriver(来店受付)</a>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

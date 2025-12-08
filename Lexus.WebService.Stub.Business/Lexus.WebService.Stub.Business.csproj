@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C6212839-3E35-4FC8-A124-E6C94EDC5393}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Lexus.WebService.Stub.Business</RootNamespace>
+    <AssemblyName>Lexus.WebService.Stub.Business</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DTO\CommonParamDTO.cs" />
+    <Compile Include="DTO\CompanyDTO.cs" />
+    <Compile Include="DTO\GeteKameraDTO.cs" />
+    <Compile Include="DTO\RaitenMokutekiDTO.cs" />
+    <Compile Include="DTO\SiteInfo.cs" />
+    <Compile Include="DTO\SiteInfoList.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Service\BaseService.cs" />
+    <Compile Include="Service\CommonService.cs" />
+    <Compile Include="Service\IC9L09701Service.cs" />
+    <Compile Include="Service\IC9L09702Service.cs" />
+    <Compile Include="Service\IC9L20101Service.cs" />
+    <Compile Include="Service\IC9L20130Service.cs" />
+    <Compile Include="Service\IC9L20134Service.cs" />
+    <Compile Include="Service\IC9L20136Service.cs" />
+    <Compile Include="Service\IC9L20137Service.cs" />
+    <Compile Include="Service\IC9L20141Service.cs" />
+    <Compile Include="Util\LogUtil.cs" />
+    <Compile Include="XML\IC9L09701RequestXml.cs" />
+    <Compile Include="XML\IC9L09702RequestXml.cs" />
+    <Compile Include="XML\IC9L20101RequestXml.cs" />
+    <Compile Include="XML\IC9L20130RequestXml.cs" />
+    <Compile Include="XML\IC9L20132RequestXml.cs" />
+    <Compile Include="XML\IC9L20134RequestXml.cs" />
+    <Compile Include="XML\IC9L20136RequestXml.cs" />
+    <Compile Include="XML\IC9L20137RequestXml.cs" />
+    <Compile Include="XML\IC9L20141RequestXml.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Lexus.WebService.Stub.DataAccess\Lexus.WebService.Stub.DataAccess.csproj">
+      <Project>{f7b7337f-2fbe-43b2-a775-6df69e21478d}</Project>
+      <Name>Lexus.WebService.Stub.DataAccess</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

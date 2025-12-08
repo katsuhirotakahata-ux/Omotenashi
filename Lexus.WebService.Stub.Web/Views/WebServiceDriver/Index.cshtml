@@ -1,0 +1,193 @@
+﻿@model Lexus.WebService.Stub.Web.Models.MainModel
+
+@{
+  ViewBag.Title = "WebServiceDriver(来店受付)";
+}
+
+<html lang="ja">
+    <head>
+        <title>Lexus WebService Stub</title>
+        <meta charset="UTF-8">
+        <!-- CSS -->
+        <link rel="stylesheet" type="text/css" href="../Content/Common.css">
+        <link rel="stylesheet" type="text/css" href="../Content/PushStub.css">
+        <!-- SCRIPT -->
+        <script src="../Scripts/jquery-1.8.2.min.js" type="text/javascript"></script>
+        <script src="../Scripts/Common.js" type="text/javascript"></script>
+        <script src="../Scripts/WebServiceDriver.js" type="text/javascript"></script>
+        
+        <script>
+
+            // ACTION登録
+            Main.GET_PARAM_ACTIONS.IC9L20101 = '@Url.Action("GetIC9L20101ParamList")';
+            Main.GET_PARAM_ACTIONS.IC9L20130 = '@Url.Action("GetIC9L20130ParamList")';
+            Main.GET_PARAM_ACTIONS.IC9L20134 = '@Url.Action("GetIC9L20134ParamList")';
+            Main.GET_PARAM_ACTIONS.IC9L20136 = '@Url.Action("GetIC9L20136ParamList")';
+            Main.GET_PARAM_ACTIONS.IC9L20137 = '@Url.Action("GetIC9L20137ParamList")';
+            Main.GET_PARAM_ACTIONS.IC9L20141 = '@Url.Action("GetIC9L20141ParamList")';
+            Main.GET_PARAM_ACTIONS.IC9L09701 = '@Url.Action("GetIC9L09701ParamList")';
+            Main.GET_PARAM_ACTIONS.IC9L09702 = '@Url.Action("GetIC9L09702ParamList")';
+        
+            Main.CREATE_XML_ACTIONS.IC9L20101 = '@Url.Action("CreateRequestXmlIC9L20101")';
+            Main.CREATE_XML_ACTIONS.IC9L20130 = '@Url.Action("CreateRequestXmlIC9L20130")';
+            Main.CREATE_XML_ACTIONS.IC9L20134 = '@Url.Action("CreateRequestXmlIC9L20134")';
+            Main.CREATE_XML_ACTIONS.IC9L20136 = '@Url.Action("CreateRequestXmlIC9L20136")';
+            Main.CREATE_XML_ACTIONS.IC9L20137 = '@Url.Action("CreateRequestXmlIC9L20137")';
+            Main.CREATE_XML_ACTIONS.IC9L20141 = '@Url.Action("CreateRequestXmlIC9L20141")';
+            Main.CREATE_XML_ACTIONS.IC9L09701 = '@Url.Action("CreateRequestXmlIC9L09701")';
+            Main.CREATE_XML_ACTIONS.IC9L09702 = '@Url.Action("CreateRequestXmlIC9L09702")';
+        
+            Main.SEND_ACTIONS.IC9L20101 = '@Url.Action("SendIC9L20101")';
+            Main.SEND_ACTIONS.IC9L20130 = '@Url.Action("SendIC9L20130")';
+            Main.SEND_ACTIONS.IC9L20134 = '@Url.Action("SendIC9L20134")';
+            Main.SEND_ACTIONS.IC9L20136 = '@Url.Action("SendIC9L20136")';
+            Main.SEND_ACTIONS.IC9L20137 = '@Url.Action("SendIC9L20137")';
+            Main.SEND_ACTIONS.IC9L20141 = '@Url.Action("SendIC9L20141")';
+            Main.SEND_ACTIONS.IC9L09701 = '@Url.Action("SendIC9L09701")';
+            Main.SEND_ACTIONS.IC9L09702 = '@Url.Action("SendIC9L09702")';
+        </script>
+    </head>
+    <body>
+        <!-- Loading -->
+        <div id="divLoadingIcon">
+            <img id="imgLoadingIcon" src="@Url.Content("~/Image/LoadingIcon.png")">
+        </div>
+        <!-- End Loading -->
+
+        <div class="mainarea">
+            <div class="stubHeader">
+                <div class="stubHeaderTitle">Lexus おもてなし管理システム WebServiceDriver画面</div>
+            </div>
+            <div class="stubMiddle">
+              <div class="commomParamListArea">
+                <div class="commom-ParamArea">
+                  <div class="commom-radioArea">
+                    @for (var i = 0; i < Model.CommonParam.SiteInfo.Count; i++)
+                    {
+                      var selname = "select" + i;
+                      
+                      if (i == 0)
+                      {
+                        <input type="radio" name="siteSelect" class="commom-radio" value="aaa" id="@selname" checked="" data-idx="@i">
+                      }
+                      else
+                      {
+                        <input type="radio" name="siteSelect" class="commom-radio" value="aaa" id="@selname" data-idx="@i">
+                      }
+                      <label for="@selname">@Model.CommonParam.SiteInfo[i].SiteName</label>
+                    }
+                  </div>
+                  
+                  @for (var i = 0; i < Model.CommonParam.SiteInfo.Count; i++)
+                  {
+                    var className = "";
+
+                    if (i == 0)
+                    {
+                      className = "commom-paramList-frame commom-active";
+                    }
+                    else
+                    {
+                      className = "commom-paramList-frame";
+                    }
+                    
+                    <div class="@className" data-idx="@i">
+                      <ul class="commom-paramList">
+                        <li class="commom-param">
+                          <div class="commom-pramTitle">会社コード</div>
+                          <input type="text" class="commom-pramValue imeOn Commom-CdKaisya" value="@Model.CommonParam.SiteInfo[i].CdKaisya"/>
+                        </li>
+                        <li class="commom-param">
+                          <div class="commom-pramTitle">店舗コード</div>
+                          <input type="text" class="commom-pramValue imeOn Commom-CdTenpo" value="@Model.CommonParam.SiteInfo[i].CdTenpo"/>
+                        </li>
+                        <li class="commom-param">
+                          <div class="commom-pramTitle">WebサーバIP(Port)</div>
+                          <input type="text" class="commom-pramValue imeOn Commom-ServerIp" value="@Model.CommonParam.SiteInfo[i].ServerIp"/>
+                        </li>
+                        <li class="commom-param">
+                          <div class="commom-pramTitle">DBインスタンス名</div>
+                          <input type="text" class="commom-pramValue imeOn Commom-DbInstance" value="@Model.CommonParam.SiteInfo[i].DbInstance"/>
+                        </li>
+                        <li class="commom-param">
+                          <div class="commom-pramTitle">DBユーザId</div>
+                          <input type="text" class="commom-pramValue imeOn Commom-DbUserId" value="@Model.CommonParam.SiteInfo[i].DbUserId"/>
+                        </li>
+                        <li class="commom-param">
+                          <div class="commom-pramTitle">DBﾊﾟｽﾜｰﾄﾞ</div>
+                          <input type="text" class="commom-pramValue imeOn Commom-DbPassWrod" value="@Model.CommonParam.SiteInfo[i].DbPassWord"/>
+                        </li>
+                      </ul>
+                    </div>
+                  }
+                </div>
+              </div>
+              
+              <ul class="tabArea">
+                <li id="TabIC9L20101" class="tab active">IC9L20101<br />ナンバー通知</li>
+                <li id="TabIC9L20134" class="tab">IC9L20134<br />お出迎え回答受信</li>
+                <li id="TabIC9L20141" class="tab">IC9L20141<br />来店目的登録</li>
+                <li id="TabIC9L20130" class="tab">IC9L20130<br />顔認証受信</li>
+                <li id="TabIC9L20136" class="tab">IC9L20136<br />顔認証紐付結果取得</li>
+                <li id="TabIC9L20137" class="tab">IC9L20137<br />顔認証登録結果受信</li>
+                <li id="TabIC9L09701" class="tab">IC9L09701<br />音声メモ登録</li>
+                <li id="TabIC9L09702" class="tab">IC9L09702<br />音声メモ取得</li>
+              </ul>
+
+              <div class="WebServiceArea">
+                <div class="ParamArea">
+                  <!-- IC9L20101 -->
+                  <div id="IC9L20101" class="paramListArea">
+                    @Html.Partial("_IC9L20101")
+                  </div>
+
+                  <!-- IC9L20134 -->
+                  <div id="IC9L20134" class="paramListArea">
+                    @Html.Partial("_IC9L20134")
+                  </div>
+
+                  <!-- IC9L20141 -->
+                  <div id="IC9L20141" class="paramListArea">
+                    @Html.Partial("_IC9L20141")
+                  </div>
+
+                  <!-- IC9L20130 -->
+                  <div id="IC9L20130" class="paramListArea">
+                    @Html.Partial("_IC9L20130")
+                  </div>
+
+                  <!-- IC9L20136 -->
+                  <div id="IC9L20136" class="paramListArea">
+                    @Html.Partial("_IC9L20136")
+                  </div>
+
+                  <!-- IC9L20137 -->
+                  <div id="IC9L20137" class="paramListArea">
+                    @Html.Partial("_IC9L20137")
+                  </div>
+
+                  <!-- IC9L09701 -->
+                  <div id="IC9L09701" class="paramListArea">
+                    @Html.Partial("_IC9L09701")
+                  </div>
+
+                  <!-- IC9L09702 -->
+                  <div id="IC9L09702" class="paramListArea">
+                    @Html.Partial("_IC9L09702")
+                  </div>
+                </div>
+                <div class="ResultArea">
+                  <div>RequestXml</div>
+                  <textarea id="requestXml"></textarea>
+                  <div>ResponseXml</div>
+                  <textarea id="responseXml"></textarea>
+                </div>
+              </div>
+            </div>
+            <div class="stubFooter">
+                <div id="btnCreateXml" class="footerBotton">XML生成</div>
+                <div id="btnPushService" class="footerBotton">通知送信</div>
+            </div>
+        </div>
+    </body>
+</html>

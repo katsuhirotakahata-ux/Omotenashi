@@ -1,0 +1,430 @@
+.mainarea {
+    width: 100%;
+    height: 100vh;
+    display: -webkit-box; /* Safari */
+    display: -ms-flexbox;
+    -webkit-box-orient: vertical; /* Safari */
+    flex-direction: column;
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(1.00, #8a8a8a), color-stop(0.00, #ccc));
+    background: -webkit-linear-gradient(#ccc, #8a8a8a);
+    background: -ms-linear-gradient(#ccc, #8a8a8a);
+    background: linear-gradient(#ccc, #8a8a8a);
+}
+
+.stubHeader {
+    min-width: 600px;
+    min-height: 70px;
+    max-height: 70px;
+    padding-left: 10px;
+    background: #000;
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    display: -webkit-box; /* Safari */
+    display: -ms-flexbox;
+    -webkit-box-align: center;
+    -webkit-align-items: center;
+    -ms-align-items: center;
+    align-items: center;
+}
+
+.stubHeaderTitle {
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+}
+
+.stubMiddle {
+    min-height: 500px;
+    padding-right: 10px;
+    -webkit-box-flex: 2;
+    -ms-flex: 2;
+    border-style: solid;
+    border-width: 2px;
+    border-color: rgb(255, 255, 255);
+    background-image: -moz-linear-gradient( 90deg, rgb(95,95,95) 0%, rgb(152,152,152) 45%, rgb(208,208,208) 70%);
+    background-image: -webkit-linear-gradient( 90deg, rgb(95,95,95) 0%, rgb(152,152,152) 45%, rgb(208,208,208) 70%);
+    background-image: -ms-linear-gradient( 90deg, rgb(95,95,95) 0%, rgb(152,152,152) 45%, rgb(208,208,208) 70%);
+    display: -webkit-box; /* Safari */
+    display: -ms-flexbox;
+    -webkit-box-orient: vertical; /* Safari */
+    flex-direction: column;
+}
+
+.WsStatusArea {
+    min-height: 40px;
+    max-height: 40px;
+    vertical-align: middle;
+}
+
+.PushTypeBtnArea {
+    min-height: 80px;
+    max-height: 80px;
+    display: -webkit-box; /* Safari */
+    display: -ms-flexbox;
+    -webkit-box-align: center;
+    -webkit-align-items: center;
+    -ms-align-items: center;
+    align-items: center;
+}
+
+.PushTypeBotton {
+    width: 130px;
+    height: 68px;
+    margin-right: 10px;
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0.00, #000), color-stop(1.00, #303030));
+    background: -webkit-linear-gradient(#000, #303030);
+    background: -ms-linear-gradient(#000, #303030);
+    background: linear-gradient(#000, #303030);
+    border: 1px solid;
+    border-color: dimgray;
+    color: white;
+    font-size: 23px;
+    text-align: center;
+}
+
+#btnPushTypeIniVal {
+    line-height: 68px;
+}
+
+#btnPushTypeNewCst {
+    line-height: 68px;
+}
+
+#btnPushTypeNotRev {
+    line-height: 68px;
+}
+
+
+.PushInfoArea {
+    overflow: auto;
+    -webkit-box-flex: 2;
+    -ms-flex: 2;
+    display: -webkit-box; /* Safari */
+    display: -ms-flexbox;
+}
+
+.PushInfoTbl {
+    width: 833px;
+    height: 60px;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-size: 20px;
+}
+
+    .PushInfoTbl tr {
+        height: 40px;
+    }
+
+        .PushInfoTbl tr td {
+            border: 2px solid #FFFFFF;
+            vertical-align: middle;
+        }
+
+.PushInfoText {
+    width: 413px;
+    height: 38px;
+    font-size: 20px;
+}
+
+.PushInfoSel {
+    width: 413px;
+    height: 38px;
+    font-size: 20px;
+}
+
+.stubFooter {
+    min-height: 70px;
+    max-height: 70px;
+    padding-left: 10px;
+    background: #000;
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    display: -webkit-box; /* Safari */
+    display: -ms-flexbox;
+    -webkit-box-align: center;
+    -webkit-align-items: center;
+    -ms-align-items: center;
+    align-items: center;
+}
+
+#btnPushService, #btnCreateXml {
+    width: 120px;
+    height: 68px;
+    line-height: 68px;
+    margin-right: 10px;
+}
+
+.footerBotton {
+    background-image: -moz-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    background-image: -webkit-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    background-image: -ms-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    box-shadow: inset 0px 1px 0px 0px rgba(255,255,255,0.06);
+    border: 1px solid;
+    border-color: dimgray;
+    color: white;
+    font-size: 25px;
+    text-align: center;
+}
+
+.tabArea {
+    min-width: 600px;
+    min-height: 80px;
+    display: -webkit-box; /* Safari */
+    display: -ms-flexbox;
+}
+
+.tab {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    margin: 10px 10px 10px 0px;
+    text-align: center;
+    font-size: 18px;
+    border-style: solid;
+    border-width: 3px;
+    border-color: rgb(0, 0, 0);
+    border-radius: 3px;
+    background-image: -moz-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    background-image: -webkit-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    background-image: -ms-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    box-shadow: inset 0px 1px 0px 0px rgba(255,255,255,0.06);
+}
+
+    .tab.active {
+        background: -webkit-gradient(linear, left top, left bottom, color-stop(0.00, #ff3600), color-stop(1.00, #cd0000));
+        background: -webkit-linear-gradient(#ff3600, #cd0000);
+        background: -ms-linear-gradient(#ff3600, #cd0000);
+        background: linear-gradient(#ff3600, #cd0000);
+    }
+
+    .tab:first-child {
+        margin: 10px 10px 10px 10px;
+    }
+
+.WebServiceArea {
+    height: 100%;
+    min-width: 600px;
+    min-height: 600px;
+    display: -webkit-box; /* Safari */
+    display: -ms-flexbox;
+}
+
+.ParamArea {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-style: solid;
+    border-width: 3px;
+    border-color: rgb(0, 0, 0);
+    border-radius: 3px;
+    background-image: -moz-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    background-image: -webkit-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    background-image: -ms-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    box-shadow: inset 0px 1px 0px 0px rgba(255,255,255,0.06);
+}
+
+.paramListArea {
+    display: none;
+}
+
+.paramList {
+    display: -webkit-box; /* Safari */
+    display: -ms-flexbox;
+    -webkit-box-orient: vertical; /* Safari */
+    flex-direction: column;
+}
+
+.param {
+    height: 35px;
+    display: -webkit-box; /* Safari */
+    display: -ms-flexbox;
+    margin-bottom: 5px;
+    border-style: solid;
+    border-bottom-width: 1px;
+    border-color: rgba(255, 255, 255, 0.302);
+    flex-wrap: wrap;
+}
+
+    .param:first-child {
+        margin-top: 5px;
+    }
+
+.pramTitle {
+    height: 35px;
+    line-height: 35px;
+    font-size: 15px;
+    width: 50%;
+}
+
+.pramValue {
+    height: 30px;
+    line-height: 30px;
+    font-size: 15px;
+    width: 50%;
+}
+
+.pramValueInner {
+    height: 30px;
+    line-height: 30px;
+    font-size: 15px;
+    width: 100%;
+}
+
+.imeOn {
+    ime-mode: active;
+}
+
+.imeOff {
+    ime-mode: disabled
+}
+
+.ResultArea {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    display: -webkit-box; /* Safari */
+    display: -ms-flexbox;
+    -webkit-box-orient: vertical; /* Safari */
+    flex-direction: column;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-style: solid;
+    border-width: 3px;
+    border-color: rgb(0, 0, 0);
+    border-radius: 3px;
+    background-image: -moz-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    background-image: -webkit-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    background-image: -ms-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    box-shadow: inset 0px 1px 0px 0px rgba(255,255,255,0.06);
+}
+
+#requestXml {
+    width: 100%;
+    height: 255px;
+}
+
+#responseXml {
+    width: 100%;
+    height: 255px;
+}
+
+
+.commomParamListArea {
+    min-height: 140px;
+    min-width: 600px;
+    display: -webkit-box; /* Safari */
+    display: -ms-flexbox;
+}
+
+.commom-ParamArea {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    margin-left: 10px;
+    margin-top: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    border-style: solid;
+    border-width: 3px;
+    border-color: rgb(0, 0, 0);
+    border-radius: 3px;
+    background-image: -moz-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    background-image: -webkit-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    background-image: -ms-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    box-shadow: inset 0px 1px 0px 0px rgba(255,255,255,0.06);
+}
+
+.commom-paramList {
+    display: -webkit-box; /* Safari */
+    display: -ms-flexbox;
+    flex-wrap: wrap;
+}
+
+.commom-paramList-frame {
+    display: none;
+}
+
+.commom-active {
+    display: block;
+}
+
+.commom-param {
+    height: 35px;
+    display: flex; /* Safari */
+    display: -ms-flexbox;
+    margin-bottom: 5px;
+    margin-left: 10px;
+    flex-wrap: wrap;
+    width: 415px
+}
+
+.commom-pramTitle {
+    height: 35px;
+    line-height: 35px;
+    font-size: 15px;
+    width: 40%;
+}
+
+.commom-pramValue {
+    height: 30px;
+    font-size: 20px;
+    width: 60%;
+}
+
+.commom-radioArea {
+    display: -webkit-box; /* Safari */
+    display: -ms-flexbox;
+    font-size: 18px;
+    height: 42px;
+    line-height: 35px;
+    padding-left: 10px;
+}
+
+.commom-radio {
+    margin-left: 10px;
+}
+
+.commom-radioArea input {
+    display: none;
+}
+
+.commom-radioArea label {
+    display: block;
+    float: left;
+    cursor: pointer;
+    width: 150px;
+    height: 35px;
+    margin: 0;
+    padding: 12px 5px;
+    background-image: -moz-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    background-image: -webkit-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    background-image: -ms-linear-gradient( -98.13deg, rgb(100,100,100) 0%, rgb(75,75,75) 49%, rgb(50,50,50) 100%);
+    color: #999;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1;
+    transition: .2s;
+    border-style: solid;
+    border-width: 1px;
+    border-color: rgb(0, 0, 0);
+}
+
+    .commom-radioArea label:first-of-type {
+        border-right: 0px;
+        border-radius: 3px 0 0 3px;
+    }
+
+    .commom-radioArea label:last-of-type {
+        border-left: 0px;
+        border-radius: 0 3px 3px 0;
+    }
+
+.commom-radioArea input[type="radio"]:checked + label {
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0.00, #ff3600), color-stop(1.00, #cd0000));
+    background: -webkit-linear-gradient(#ff3600, #cd0000);
+    background: -ms-linear-gradient(#ff3600, #cd0000);
+    background: linear-gradient(#ff3600, #cd0000);
+    color: #fff;
+}

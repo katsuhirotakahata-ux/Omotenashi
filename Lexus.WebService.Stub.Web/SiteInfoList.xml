@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SiteInfos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SiteInfo>
+    <SiteName>L水戸</SiteName>
+    <CdKaisya>01</CdKaisya>
+    <CdTenpo>50 </CdTenpo>
+    <ServerIp>192.168.100.5:8001</ServerIp>
+    <DbUserId>OmotenashiDB</DbUserId>
+    <DbPassWord>OmotenashiDB#0715</DbPassWord>
+    <DbInstance>192.168.100.5/eCRB</DbInstance>
+    <CarInfo>
+      <NoRikush>名古屋</NoRikush>
+      <NoSyasyu>350</NoSyasyu>
+      <NoGyotai>た</NoGyotai>
+      <NoSeiri>3711</NoSeiri>
+      <VclPicNm>a.jpg</VclPicNm>
+    </CarInfo>
+  </SiteInfo>
+  <SiteInfo>
+    <SiteName>矢田部</SiteName>
+    <CdKaisya>01</CdKaisya>
+    <CdTenpo>31 </CdTenpo>
+    <ServerIp>192.168.100.5:8001</ServerIp>
+    <DbUserId>OmotenashiDB</DbUserId>
+    <DbPassWord>OmotenashiDB#1121</DbPassWord>
+    <DbInstance>10.130.221.6/eCRB</DbInstance>
+    <CarInfo>
+      <NoRikush>名古屋</NoRikush>
+      <NoSyasyu>345</NoSyasyu>
+      <NoGyotai>す</NoGyotai>
+      <NoSeiri>4520</NoSeiri>
+      <VclPicNm>a.jpg</VclPicNm>
+    </CarInfo>
+    <CarInfo>
+      <NoRikush>名古屋</NoRikush>
+      <NoSyasyu>345</NoSyasyu>
+      <NoGyotai>す</NoGyotai>
+      <NoSeiri>4521</NoSeiri>
+      <VclPicNm>a.jpg</VclPicNm>
+    </CarInfo>
+    <CarInfo>
+      <NoRikush>名古屋</NoRikush>
+      <NoSyasyu>345</NoSyasyu>
+      <NoGyotai>す</NoGyotai>
+      <NoSeiri>4522</NoSeiri>
+      <VclPicNm>a.jpg</VclPicNm>
+    </CarInfo>
+    <CarInfo>
+      <NoRikush>名古屋</NoRikush>
+      <NoSyasyu>345</NoSyasyu>
+      <NoGyotai>す</NoGyotai>
+      <NoSeiri>4523</NoSeiri>
+      <VclPicNm>a.jpg</VclPicNm>
+    </CarInfo>
+  </SiteInfo>
+  <SiteInfo>
+    <SiteName>鹿島店</SiteName>
+    <CdKaisya>01</CdKaisya>
+    <CdTenpo>32 </CdTenpo>
+    <ServerIp>192.168.100.5:8001</ServerIp>
+    <DbUserId>OmotenashiDB</DbUserId>
+    <DbPassWord>OmotenashiDB#0715</DbPassWord>
+    <DbInstance>10.130.221.6/eCRB</DbInstance>
+    <CarInfo>
+      <NoRikush>名古屋</NoRikush>
+      <NoSyasyu>345</NoSyasyu>
+      <NoGyotai>す</NoGyotai>
+      <NoSeiri>4640</NoSeiri>
+      <VclPicNm>a.jpg</VclPicNm>
+    </CarInfo>
+  </SiteInfo>
+</SiteInfos>
