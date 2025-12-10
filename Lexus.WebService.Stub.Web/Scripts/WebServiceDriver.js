@@ -177,7 +177,7 @@ $(function () {
 
         var postParam = {
             xml: encodeURI(xml),
-            serverIp: $(".commom-active").find(".Commom-ServerIp").val(),
+            serverHost: $(".commom-active").find(".Commom-ServerHost").val(),
             dbUserId: $(".commom-active").find(".Commom-DbUserId").val(),
             dbPassWord: $(".commom-active").find(".Commom-DbPassWrod").val()
         };
@@ -253,7 +253,7 @@ function GetTubSelectParam() {
     var postParam = {
         kaisyaCode: $(".commom-active").find(".Commom-CdKaisya").val(),
         tenpoCode: $(".commom-active").find(".Commom-CdTenpo").val(),
-        serverIp: $(".commom-active").find(".Commom-ServerIp").val(),
+        serverHost: $(".commom-active").find(".Commom-ServerHost").val(),
         dbUserId: $(".commom-active").find(".Commom-DbUserId").val(),
         dbPassWord: $(".commom-active").find(".Commom-DbPassWrod").val(),
         instanceName: $(".commom-active").find(".Commom-DbInstance").val()

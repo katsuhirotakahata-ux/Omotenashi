@@ -5,7 +5,7 @@
     <CdKaisya>01</CdKaisya>
     <CdTenpo>50 </CdTenpo>
     <CdHanbaiten>03101</CdHanbaiten>
-    <ServerIp>192.168.100.5:8001</ServerIp>
+    <ServerHost>omotenashi-system.jp</ServerHost>
     <DbUserId>OmotenashiDB</DbUserId>
     <DbPassWord>OmotenashiDB#0715</DbPassWord>
     <DbInstance>192.168.100.5/eCRB</DbInstance>
@@ -22,7 +22,7 @@
     <CdKaisya>01</CdKaisya>
     <CdTenpo>31 </CdTenpo>
     <CdHanbaiten>03101</CdHanbaiten>
-    <ServerIp>192.168.100.5:8001</ServerIp>
+    <ServerHost>omotenashi-system.jp</ServerHost>
     <DbUserId>OmotenashiDB</DbUserId>
     <DbPassWord>OmotenashiDB#1121</DbPassWord>
     <DbInstance>10.130.221.6/eCRB</DbInstance>
@@ -60,7 +60,7 @@
     <CdKaisya>01</CdKaisya>
     <CdTenpo>32 </CdTenpo>
     <CdHanbaiten>03101</CdHanbaiten>
-    <ServerIp>192.168.100.5:8001</ServerIp>
+    <ServerHost>omotenashi-system.jp</ServerHost>
     <DbUserId>OmotenashiDB</DbUserId>
     <DbPassWord>OmotenashiDB#0715</DbPassWord>
     <DbInstance>10.130.221.6/eCRB</DbInstance>
@@ -71,5 +71,6 @@
       <NoSeiri>4640</NoSeiri>
       <VclPicNm>a.jpg</VclPicNm>
     </CarInfo>
-  </SiteInfo>
+  
+</SiteInfo>
 </SiteInfos>

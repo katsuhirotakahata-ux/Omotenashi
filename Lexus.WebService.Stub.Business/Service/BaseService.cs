@@ -12,7 +12,7 @@ namespace Lexus.WebService.Stub.Business.Service
     public class BaseService
     {
         protected string _MethodName;
-        protected string _ServerIp;
+        protected string _ServerHost;
         protected string _DbUserId;
         protected string _DbPassWord;
         protected bool _IsDbAccess;
@@ -25,26 +25,26 @@ namespace Lexus.WebService.Stub.Business.Service
             switch (tenpoCode)
             {
                 case "108":
-                    this._ServerIp = ConfigurationManager.AppSettings["Lexus.WebService.Stub.ServerIpTaka"];
+                    this._ServerHost = ConfigurationManager.AppSettings["Lexus.WebService.Stub.ServerHostTaka"];
                     break;
                 case "77":
-                    this._ServerIp = ConfigurationManager.AppSettings["Lexus.WebService.Stub.ServerIpHosi"];
+                    this._ServerHost = ConfigurationManager.AppSettings["Lexus.WebService.Stub.ServerHostHosi"];
                     break;
                 case "50":
-                    this._ServerIp = ConfigurationManager.AppSettings["Lexus.WebService.Stub.ServerIpKasi"];
+                    this._ServerHost = ConfigurationManager.AppSettings["Lexus.WebService.Stub.ServerHostKasi"];
                     break;
                 default:
-                    this._ServerIp = ConfigurationManager.AppSettings["Lexus.WebService.Stub.ServerIpTaka"];
+                    this._ServerHost = ConfigurationManager.AppSettings["Lexus.WebService.Stub.ServerHostTaka"];
                     break;
             }
             string IsDb = ConfigurationManager.AppSettings["Lexus.WebService.Stub.IsDbAccess"];
             this._IsDbAccess = (IsDb == "True");
         }
 
-        public BaseService(string methodName, string serverIp, string dbUserId, string dbPassWord)
+        public BaseService(string methodName, string serverHost, string dbUserId, string dbPassWord)
         {
             this._MethodName = methodName;
-            this._ServerIp = serverIp;
+            this._ServerHost = serverHost;
             this._DbUserId = dbUserId;
             this._DbPassWord = dbPassWord;
         }
@@ -59,11 +59,11 @@ namespace Lexus.WebService.Stub.Business.Service
         /// <returns></returns>
         public string GetWebServiceUrl(string blockCode = "L2")
         {
-            string url = "http://" + _ServerIp + "/" + blockCode + "/WebService/WebServices.asmx/" + _MethodName;
+            string url = "https://" + _ServerHost + "/" + blockCode + "/WebService/WebServices.asmx/" + _MethodName;
 
             if (blockCode == "L0")
             {
-                url = "http://" + _ServerIp + "/" + blockCode + "/WebService/WebService.asmx/" + _MethodName;
+                url = "https://" + _ServerHost + "/" + blockCode + "/WebService/WebService.asmx/" + _MethodName;
             }
 
             return url;

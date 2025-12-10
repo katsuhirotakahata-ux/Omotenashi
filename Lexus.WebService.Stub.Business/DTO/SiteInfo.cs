@@ -38,10 +38,10 @@ namespace Lexus.WebService.Stub.Business.DTO
         public string CdHanbaiten { get; set; }
 
         /// <summary>
-        /// サーバーIP
+        /// サーバーHost
         /// </summary>
-        [XmlElement("ServerIp")]
-        public string ServerIp { get; set; }
+        [XmlElement("ServerHost")]
+        public string ServerHost { get; set; }
 
         /// <summary>
         /// DBUserId

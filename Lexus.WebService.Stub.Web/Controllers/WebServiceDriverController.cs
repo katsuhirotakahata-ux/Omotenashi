@@ -38,7 +38,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return View(model);
         }
 
-        public ActionResult GetIC9L20101ParamList(string kaisyaCode, string tenpoCode, string serverIp, string dbUserId, string dbPassWord, string instanceName)
+        public ActionResult GetIC9L20101ParamList(string kaisyaCode, string tenpoCode, string serverHost, string dbUserId, string dbPassWord, string instanceName)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -47,7 +47,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             IC9L20101Data data = new IC9L20101Data();
             try
             {
-                CommonService commonSvc = new CommonService("", serverIp, dbUserId, dbPassWord);
+                CommonService commonSvc = new CommonService("", serverHost, dbUserId, dbPassWord);
                 data.companyList = commonSvc.GetCompanyList();
                 data.gateKameraList = commonSvc.GetGateCameraList(kaisyaCode, tenpoCode, dbUserId, dbPassWord, instanceName);
                 data.NoRikush = "名古屋";
@@ -89,7 +89,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return PartialView("_IC9L20101GKList", data);
         }
 
-        public ActionResult GetIC9L20134ParamList(string kaisyaCode, string tenpoCode, string serverIp, string dbUserId, string dbPassWord, string instanceName)
+        public ActionResult GetIC9L20134ParamList(string kaisyaCode, string tenpoCode, string serverHost, string dbUserId, string dbPassWord, string instanceName)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -98,7 +98,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             IC9L20134Data data = new IC9L20134Data();
             try
             {
-                CommonService commonSvc = new CommonService("", serverIp, dbUserId, dbPassWord);
+                CommonService commonSvc = new CommonService("", serverHost, dbUserId, dbPassWord);
                 data.companyList = commonSvc.GetCompanyList();
                 data.raitenTutiList = commonSvc.GetRaitenTutiList(kaisyaCode, tenpoCode, dbUserId, dbPassWord, instanceName);
                 data.CdWelcomeStaff = "L88888";
@@ -149,7 +149,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return ret;
         }
 
-        public ActionResult GetIC9L20141ParamList(string kaisyaCode, string tenpoCode, string serverIp, string dbUserId, string dbPassWord, string instanceName)
+        public ActionResult GetIC9L20141ParamList(string kaisyaCode, string tenpoCode, string serverHost, string dbUserId, string dbPassWord, string instanceName)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -157,7 +157,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             IC9L20141Data data = new IC9L20141Data();
             try
             {
-                CommonService commonSvc = new CommonService("", serverIp, dbUserId, dbPassWord);
+                CommonService commonSvc = new CommonService("", serverHost, dbUserId, dbPassWord);
                 data.companyList = commonSvc.GetCompanyList();
                 data.raitenTutiList = commonSvc.GetRaitenTutiList(kaisyaCode, tenpoCode, dbUserId, dbPassWord, instanceName);
                 data.raitenList = commonSvc.GetRaitenMokutekiList(kaisyaCode, tenpoCode, dbUserId, dbPassWord, instanceName);
@@ -176,11 +176,11 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return PartialView("_IC9L20141", model);
         }
 
-        public ActionResult GetIC9L20130ParamList(string kaisyaCode, string tenpoCode, string serverIp, string dbUserId, string dbPassWord)
+        public ActionResult GetIC9L20130ParamList(string kaisyaCode, string tenpoCode, string serverHost, string dbUserId, string dbPassWord)
         {
             var model = new MainModel();
             IC9L20130Data data = new IC9L20130Data();
-            CommonService commonSvc = new CommonService("", serverIp, dbUserId, dbPassWord);
+            CommonService commonSvc = new CommonService("", serverHost, dbUserId, dbPassWord);
             data.companyList = commonSvc.GetCompanyList();
             data.IdKaoTouroku = "0";
             data.MjKaoImageBaseName = "70738_0_0000000281";
@@ -191,7 +191,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return PartialView("_IC9L20130", model);
         }
 
-        public ActionResult GetIC9L20136ParamList(string kaisyaCode, string tenpoCode, string serverIp, string dbUserId, string dbPassWord)
+        public ActionResult GetIC9L20136ParamList(string kaisyaCode, string tenpoCode, string serverHost, string dbUserId, string dbPassWord)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -199,7 +199,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             IC9L20136Data data = new IC9L20136Data();
             try
             {
-                CommonService commonSvc = new CommonService("", serverIp, dbUserId, dbPassWord);
+                CommonService commonSvc = new CommonService("", serverHost, dbUserId, dbPassWord);
                 data.companyList = commonSvc.GetCompanyList();
                 model.IC9L20136 = data;
             }
@@ -213,7 +213,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return PartialView("_IC9L20136", model);
         }
 
-        public ActionResult GetIC9L20137ParamList(string kaisyaCode, string tenpoCode, string serverIp, string dbUserId, string dbPassWord)
+        public ActionResult GetIC9L20137ParamList(string kaisyaCode, string tenpoCode, string serverHost, string dbUserId, string dbPassWord)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -221,7 +221,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             IC9L20137Data data = new IC9L20137Data();
             try
             {
-                CommonService commonSvc = new CommonService("", serverIp, dbUserId, dbPassWord);
+                CommonService commonSvc = new CommonService("", serverHost, dbUserId, dbPassWord);
                 data.companyList = commonSvc.GetCompanyList();
                 data.IdKaoTouroku = "11111";
                 data.IdCustomer = "22222";
@@ -240,7 +240,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return PartialView("_IC9L20137", model);
         }
 
-        public ActionResult GetIC9L09701ParamList(string kaisyaCode, string tenpoCode, string serverIp, string dbUserId, string dbPassWord, string instanceName)
+        public ActionResult GetIC9L09701ParamList(string kaisyaCode, string tenpoCode, string serverHost, string dbUserId, string dbPassWord, string instanceName)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -248,7 +248,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             IC9L09701Data data = new IC9L09701Data();
             try
             {
-                CommonService commonSvc = new CommonService("", serverIp, dbUserId, dbPassWord);
+                CommonService commonSvc = new CommonService("", serverHost, dbUserId, dbPassWord);
                 data.CdCstmr = "";
                 data.CdOkyaku = "";
                 data.CdRtt = "";
@@ -267,7 +267,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return PartialView("_IC9L09701", model);
         }
 
-        public ActionResult GetIC9L09702ParamList(string kaisyaCode, string tenpoCode, string serverIp, string dbUserId, string dbPassWord, string instanceName)
+        public ActionResult GetIC9L09702ParamList(string kaisyaCode, string tenpoCode, string serverHost, string dbUserId, string dbPassWord, string instanceName)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -275,7 +275,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             IC9L09702Data data = new IC9L09702Data();
             try
             {
-                CommonService commonSvc = new CommonService("", serverIp, dbUserId, dbPassWord);
+                CommonService commonSvc = new CommonService("", serverHost, dbUserId, dbPassWord);
                 data.CdCstmr = "";
                 data.CdOkyaku = "";
                 data.CdRtt = "";
@@ -295,7 +295,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
 
         #region 送信系
 
-        public ActionResult SendIC9L20101(string xml, string serverIp, string dbUserId, string dbPassWord)
+        public ActionResult SendIC9L20101(string xml, string serverHost, string dbUserId, string dbPassWord)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -317,7 +317,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
                     throw new XmlException();
                 }
 
-                IC9L20101Service svc = new IC9L20101Service("IC9L20101", serverIp, dbUserId, dbPassWord);
+                IC9L20101Service svc = new IC9L20101Service("IC9L20101", serverHost, dbUserId, dbPassWord);
                 string ret = svc.Send(xmlData);
 
                 resultCode = "0";
@@ -338,7 +338,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return Json(new { ResultCode = resultCode, Message = message });
         }
 
-        public ActionResult SendIC9L20134(string xml, string serverIp, string dbUserId, string dbPassWord)
+        public ActionResult SendIC9L20134(string xml, string serverHost, string dbUserId, string dbPassWord)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -360,7 +360,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
                     throw new XmlException();
                 }
 
-                IC9L20134Service svc = new IC9L20134Service("IC9L20134", serverIp, dbUserId, dbPassWord);
+                IC9L20134Service svc = new IC9L20134Service("IC9L20134", serverHost, dbUserId, dbPassWord);
                 string ret = svc.Send(xmlData);
 
                 resultCode = "0";
@@ -381,7 +381,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return Json(new { ResultCode = resultCode, Message = message });
         }
 
-        public ActionResult SendIC9L20141(string xml, string serverIp, string dbUserId, string dbPassWord)
+        public ActionResult SendIC9L20141(string xml, string serverHost, string dbUserId, string dbPassWord)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -403,7 +403,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
                     throw new XmlException();
                 }
 
-                IC9L20141Service svc = new IC9L20141Service("IC9L20141", serverIp, dbUserId, dbPassWord);
+                IC9L20141Service svc = new IC9L20141Service("IC9L20141", serverHost, dbUserId, dbPassWord);
                 string ret = svc.Send(xmlData);
 
                 resultCode = "0";
@@ -424,7 +424,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return Json(new { ResultCode = resultCode, Message = message });
         }
 
-        public ActionResult SendIC9L20130(string xml, string serverIp, string dbUserId, string dbPassWord)
+        public ActionResult SendIC9L20130(string xml, string serverHost, string dbUserId, string dbPassWord)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -446,7 +446,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
                     throw new XmlException();
                 }
 
-                IC9L20130Service svc = new IC9L20130Service("IC9L20130", serverIp, dbUserId, dbPassWord);
+                IC9L20130Service svc = new IC9L20130Service("IC9L20130", serverHost, dbUserId, dbPassWord);
                 string ret = svc.Send(xmlData);
 
                 resultCode = "0";
@@ -467,7 +467,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return Json(new { ResultCode = resultCode, Message = message });
         }
 
-        public ActionResult SendIC9L20136(string xml, string serverIp, string dbUserId, string dbPassWord)
+        public ActionResult SendIC9L20136(string xml, string serverHost, string dbUserId, string dbPassWord)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -489,7 +489,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
                     throw new XmlException();
                 }
 
-                IC9L20136Service svc = new IC9L20136Service("IC9L20136", serverIp, dbUserId, dbPassWord);
+                IC9L20136Service svc = new IC9L20136Service("IC9L20136", serverHost, dbUserId, dbPassWord);
                 string ret = svc.Send(xmlData);
 
                 resultCode = "0";
@@ -510,7 +510,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return Json(new { ResultCode = resultCode, Message = message });
         }
 
-        public ActionResult SendIC9L20137(string xml, string serverIp, string dbUserId, string dbPassWord)
+        public ActionResult SendIC9L20137(string xml, string serverHost, string dbUserId, string dbPassWord)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -532,7 +532,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
                     throw new XmlException();
                 }
 
-                IC9L20137Service svc = new IC9L20137Service("IC9L20137", serverIp, dbUserId, dbPassWord);
+                IC9L20137Service svc = new IC9L20137Service("IC9L20137", serverHost, dbUserId, dbPassWord);
                 string ret = svc.Send(xmlData);
 
                 resultCode = "0";
@@ -553,7 +553,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return Json(new { ResultCode = resultCode, Message = message });
         }
 
-        public ActionResult SendIC9L09701(string xml, string serverIp, string dbUserId, string dbPassWord)
+        public ActionResult SendIC9L09701(string xml, string serverHost, string dbUserId, string dbPassWord)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -575,7 +575,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
                     throw new XmlException();
                 }
 
-                IC9L09701Service svc = new IC9L09701Service("IC9L09701", serverIp, dbUserId, dbPassWord);
+                IC9L09701Service svc = new IC9L09701Service("IC9L09701", serverHost, dbUserId, dbPassWord);
                 string ret = svc.Send(xmlData);
 
                 resultCode = "0";
@@ -596,7 +596,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return Json(new { ResultCode = resultCode, Message = message });
         }
 
-        public ActionResult SendIC9L09702(string xml, string serverIp, string dbUserId, string dbPassWord)
+        public ActionResult SendIC9L09702(string xml, string serverHost, string dbUserId, string dbPassWord)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -618,7 +618,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
                     throw new XmlException();
                 }
 
-                IC9L09702Service svc = new IC9L09702Service("IC9L09702", serverIp, dbUserId, dbPassWord);
+                IC9L09702Service svc = new IC9L09702Service("IC9L09702", serverHost, dbUserId, dbPassWord);
                 string ret = svc.Send(xmlData);
 
                 resultCode = "0";

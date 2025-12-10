@@ -18,8 +18,8 @@ namespace Lexus.WebService.Stub.Business.Service
         {
         }
 
-        public IC9L09701Service(string methodName, string serverIp, string dbUserId, string dbPassWord)
-            : base(methodName, serverIp, dbUserId, dbPassWord)
+        public IC9L09701Service(string methodName, string serverHost, string dbUserId, string dbPassWord)
+            : base(methodName, serverHost, dbUserId, dbPassWord)
         {
         }
         #endregion

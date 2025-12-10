@@ -25,8 +25,8 @@ namespace Lexus.WebService.Stub.Business.Service
         {
         }
 
-        public CommonService(string methodName, string serverIp, string dbUserId, string dbPassWord)
-            : base(methodName, serverIp, dbUserId, dbPassWord)
+        public CommonService(string methodName, string serverHost, string dbUserId, string dbPassWord)
+            : base(methodName, serverHost, dbUserId, dbPassWord)
         {
         }
         #endregion
@@ -214,7 +214,7 @@ namespace Lexus.WebService.Stub.Business.Service
                     CdHanbaiten = "",
                     DbPassWord = "",
                     DbUserId = "",
-                    ServerIp = "",
+                    ServerHost = "",
                     DbInstance = ""
                 };
 
