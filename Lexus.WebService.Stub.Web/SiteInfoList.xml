@@ -4,6 +4,7 @@
     <SiteName>L水戸</SiteName>
     <CdKaisya>01</CdKaisya>
     <CdTenpo>50 </CdTenpo>
+    <CdHanbaiten>03101</CdHanbaiten>
     <ServerIp>192.168.100.5:8001</ServerIp>
     <DbUserId>OmotenashiDB</DbUserId>
     <DbPassWord>OmotenashiDB#0715</DbPassWord>
@@ -20,6 +21,7 @@
     <SiteName>矢田部</SiteName>
     <CdKaisya>01</CdKaisya>
     <CdTenpo>31 </CdTenpo>
+    <CdHanbaiten>03101</CdHanbaiten>
     <ServerIp>192.168.100.5:8001</ServerIp>
     <DbUserId>OmotenashiDB</DbUserId>
     <DbPassWord>OmotenashiDB#1121</DbPassWord>
@@ -57,6 +59,7 @@
     <SiteName>鹿島店</SiteName>
     <CdKaisya>01</CdKaisya>
     <CdTenpo>32 </CdTenpo>
+    <CdHanbaiten>03101</CdHanbaiten>
     <ServerIp>192.168.100.5:8001</ServerIp>
     <DbUserId>OmotenashiDB</DbUserId>
     <DbPassWord>OmotenashiDB#0715</DbPassWord>

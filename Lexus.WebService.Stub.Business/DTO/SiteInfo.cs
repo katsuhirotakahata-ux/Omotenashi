@@ -32,6 +32,12 @@ namespace Lexus.WebService.Stub.Business.DTO
         public string CdTenpo { get; set; }
 
         /// <summary>
+        /// 販売店コード
+        /// </summary>
+        [XmlElement("CdHanbaiten")]
+        public string CdHanbaiten { get; set; }
+
+        /// <summary>
         /// サーバーIP
         /// </summary>
         [XmlElement("ServerIp")]

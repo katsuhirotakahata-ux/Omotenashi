@@ -155,6 +155,13 @@ namespace Lexus.WebService.Stub.Business.XML
             private string outCdTenpo;
 
             /// <summary>
+            /// CdHanbaitenタグの定義
+            /// </summary>
+            /// <remarks></remarks>
+            [System.Xml.Serialization.XmlElementAttribute(ElementName = "CdHanbaiten", IsNullable = false)]
+            private string outCdHanbaiten;
+
+            /// <summary>
             /// IdKaoTourokuタグの定義
             /// </summary>
             /// <remarks></remarks>
@@ -220,6 +227,19 @@ namespace Lexus.WebService.Stub.Business.XML
             {
                 get { return outCdTenpo; }
                 set { outCdTenpo = value; }
+            }
+
+            /// <summary>
+            /// CdHanbaitenタグ用のプロパティ
+            /// </summary>
+            /// <value></value>
+            /// <returns></returns>
+            /// <remarks></remarks>
+            [System.Xml.Serialization.XmlElementAttribute(ElementName = "CdHanbaiten", IsNullable = false)]
+            public string CdHanbaiten
+            {
+                get { return outCdHanbaiten; }
+                set { outCdHanbaiten = value; }
             }
 
             /// <summary>

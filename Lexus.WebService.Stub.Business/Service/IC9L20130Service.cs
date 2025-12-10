@@ -32,7 +32,7 @@ namespace Lexus.WebService.Stub.Business.Service
 
         #region 公開関数
 
-        public string CreateRequestXML(string CdKaisya, string CdTenpo, string IdKaoTouroku, string MjKaoImageBaseName, string MjKaoImageExt, string CameraCode, string GroupId, string VerifyScore)
+        public string CreateRequestXML(string CdKaisya, string CdTenpo, string CdHanbaiten, string IdKaoTouroku, string MjKaoImageBaseName, string MjKaoImageExt, string CameraCode, string GroupId, string VerifyScore)
         {
             IC9L20130RequestXml xml = new IC9L20130RequestXml();
 
@@ -49,6 +49,7 @@ namespace Lexus.WebService.Stub.Business.Service
             {
                 CdKaisya = CdKaisya,
                 CdTenpo = CdTenpo,
+                CdHanbaiten = CdHanbaiten,
                 IdKaoTouroku = IdKaoTouroku,
                 MjKaoImageBaseName = MjKaoImageBaseName,
                 MjKaoImageExt = MjKaoImageExt,

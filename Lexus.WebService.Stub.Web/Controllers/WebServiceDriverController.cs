@@ -643,7 +643,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
 
         #region XML生成系
 
-        public ActionResult CreateRequestXmlIC9L20101(string CdKaisya, string CdTenpo, string CdHanbaitn, string CdKamera, string NoRikush, string NoSyasyu, string NoGyotai, string NoSeiri, string KbSyasyu, string KbInOut, string VclPicNm)
+        public ActionResult CreateRequestXmlIC9L20101(string CdKaisya, string CdTenpo, string CdHanbaiten, string CdKamera, string NoRikush, string NoSyasyu, string NoGyotai, string NoSeiri, string KbSyasyu, string KbInOut, string VclPicNm)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -654,7 +654,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             try
             {
                 IC9L20101Service svc = new IC9L20101Service("IC9L20101", CdTenpo);
-                string ret = svc.CreateRequestXML(CdKaisya, CdTenpo, CdHanbaitn, CdKamera, NoRikush, NoSyasyu, NoGyotai, NoSeiri, KbSyasyu, KbInOut, VclPicNm);
+                string ret = svc.CreateRequestXML(CdKaisya, CdTenpo, CdHanbaiten, CdKamera, NoRikush, NoSyasyu, NoGyotai, NoSeiri, KbSyasyu, KbInOut, VclPicNm);
 
                 resultCode = "0";
                 message = ret;
@@ -722,7 +722,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             return Json(new { ResultCode = resultCode, Message = message });
         }
 
-        public ActionResult CreateRequestXmlIC9L20130(string CdKaisya, string CdTenpo, string IdKaoTouroku, string MjKaoImageBaseName, string MjKaoImageExt, string CameraCode, string GroupId, string VerifyScore)
+        public ActionResult CreateRequestXmlIC9L20130(string CdKaisya, string CdTenpo, string CdHanbaiten, string IdKaoTouroku, string MjKaoImageBaseName, string MjKaoImageExt, string CameraCode, string GroupId, string VerifyScore)
         {
             var watch = Stopwatch.StartNew();
             LogUtil.Info(string.Format("{0} Begin.", MethodBase.GetCurrentMethod().Name));
@@ -733,7 +733,7 @@ namespace Lexus.WebService.Stub.Web.Controllers
             try
             {
                 IC9L20130Service svc = new IC9L20130Service("IC9L20130", CdTenpo);
-                string ret = svc.CreateRequestXML(CdKaisya, CdTenpo, IdKaoTouroku, MjKaoImageBaseName, MjKaoImageExt, CameraCode, GroupId, VerifyScore);
+                string ret = svc.CreateRequestXML(CdKaisya, CdTenpo, CdHanbaiten, IdKaoTouroku, MjKaoImageBaseName, MjKaoImageExt, CameraCode, GroupId, VerifyScore);
 
                 resultCode = "0";
                 message = ret;

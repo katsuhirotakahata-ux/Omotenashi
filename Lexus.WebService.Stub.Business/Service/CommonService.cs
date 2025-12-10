@@ -1,15 +1,18 @@
-﻿using System;
+﻿using Lexus.WebService.Stub.Business.DTO;
+using Lexus.WebService.Stub.Business.Util;
+using Lexus.WebService.Stub.DataAccess.DataAccess;
+using System;
 using System.Collections.Generic;
 using System.Configuration;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Data;
 using System.Data.Common;
 using System.IO;
+using System.Linq;
+using System.Reflection;
+using System.Text;
+using System.Text.Json;
+using System.Threading.Tasks;
 using System.Xml.Serialization;
-using Lexus.WebService.Stub.Business.DTO;
-using Lexus.WebService.Stub.DataAccess.DataAccess;
 
 namespace Lexus.WebService.Stub.Business.Service
 {
@@ -39,7 +42,7 @@ namespace Lexus.WebService.Stub.Business.Service
                 CdKaisya = "02",
                 CdTenpo ="108",
                 MjTenpo = "高岳",
-                CdHanbaitn = "24765"
+                CdHanbaiten = "24765"
             });
 
             // 星ヶ丘
@@ -48,7 +51,7 @@ namespace Lexus.WebService.Stub.Business.Service
                 CdKaisya = "01",
                 CdTenpo = "77",
                 MjTenpo = "星ヶ丘",
-                CdHanbaitn = "24756"
+                CdHanbaiten = "24756"
             });
 
             // 柏
@@ -57,7 +60,7 @@ namespace Lexus.WebService.Stub.Business.Service
                 CdKaisya = "01",
                 CdTenpo = "50",
                 MjTenpo = "柏",
-                CdHanbaitn = "23151"
+                CdHanbaiten = "23151"
             });
 
             return list;
@@ -208,7 +211,8 @@ namespace Lexus.WebService.Stub.Business.Service
                     SiteName = "",
                     CdKaisya = "",
                     CdTenpo = "",
-                    DbPassWord= "",
+                    CdHanbaiten = "",
+                    DbPassWord = "",
                     DbUserId = "",
                     ServerIp = "",
                     DbInstance = ""

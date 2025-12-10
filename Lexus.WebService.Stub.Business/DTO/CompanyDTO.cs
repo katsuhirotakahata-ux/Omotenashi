@@ -26,6 +26,6 @@ namespace Lexus.WebService.Stub.Business.DTO
         /// <summary>
         /// 販売店コード
         /// </summary>
-        public string CdHanbaitn { get; set; }
+        public string CdHanbaiten { get; set; }
     }
 }

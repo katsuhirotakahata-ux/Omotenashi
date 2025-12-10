@@ -492,7 +492,7 @@ function CreateXmlIC9L20101() {
     var param = {
         CdKaisya: $(".commom-active").find(".Commom-CdKaisya").val(),
         CdTenpo: $(".commom-active").find(".Commom-CdTenpo").val(),
-        CdHanbaitn: "24756",
+        CdHanbaiten: $(".commom-active").find(".Commom-CdHanbaiten").val(),
         CdKamera: $("#IC9L20101-CdKamera").val(),
         NoRikush: $("#IC9L20101-NoRikush").val(),
         NoSyasyu: $("#IC9L20101-NoSyasyu").val(),
@@ -573,6 +573,7 @@ function CreateXmlIC9L20130() {
     var param = {
         CdKaisya: $(".commom-active").find(".Commom-CdKaisya").val(),
         CdTenpo: $(".commom-active").find(".Commom-CdTenpo").val(),
+        CdHanbaiten: $(".commom-active").find(".Commom-CdHanbaiten").val(),
         IdKaoTouroku: $("#IC9L20130-IdKaoTouroku").val(),
         MjKaoImageBaseName: $("#IC9L20130-MjKaoImageBaseName").val(),
         MjKaoImageExt: $("#IC9L20130-MjKaoImageExt").val(),

@@ -28,7 +28,7 @@ namespace Lexus.WebService.Stub.Business.Service
 
         #region 公開関数
 
-        public string CreateRequestXML(string CdKaisya, string CdTenpo, string CdHanbaitn, string CdKamera, string NoRikush
+        public string CreateRequestXML(string CdKaisya, string CdTenpo, string CdHanbaiten, string CdKamera, string NoRikush
             , string NoSyasyu, string NoGyotai, string NoSeiri, string KbSyasyu, string KbInOut, string VclPicNm)
         {
             IC9L20101RequestXml xml = new IC9L20101RequestXml();
@@ -45,7 +45,7 @@ namespace Lexus.WebService.Stub.Business.Service
                 DdKenchi = DateTime.Now.ToString("yyyy/MM/dd HH:mm:ss"),
                 CdKaisya = CdKaisya,
                 CdTenpo = CdTenpo,
-                CdHanbaitn = CdHanbaitn,
+                CdHanbaitn = CdHanbaiten,
                 CdKamera = CdKamera,
                 NoRikush = NoRikush,
                 NoSyasyu = NoSyasyu,
